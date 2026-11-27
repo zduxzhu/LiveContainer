@@ -2,21 +2,21 @@
   "name": "LiveContainer + SideStore (Nightly)",
   "identifier": "com.livecontainer.source.nightly",
   "website": "https://github.com/LiveContainer/LiveContainer",
-  "subtitle": "LiveContainer + SideStore Nightly AltStore/SideStore source.",
-  "description": "Nightly channel for the combined LiveContainer + SideStore app. The Nightly IPA URL follows the upstream nightly release.",
+  "subtitle": "Automatically updated from the official LiveContainer Nightly release.",
+  "description": "LiveContainer + SideStore Nightly source. Metadata and the combined IPA download are refreshed automatically from the official upstream Nightly release.",
   "tintColor": "#0784FC",
   "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
   "headerURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/header.png",
   "apps": [
     {
       "beta": false,
-      "name": "LiveContainer + SideStore (Nightly)",
+      "name": "LiveContainer (nightly)",
       "bundleIdentifier": "com.kdt.livecontainer",
       "developerName": "LiveContainer Team",
       "subtitle": "Run iOS apps without actually installing them!",
       "version": "3.8.14",
       "versionDate": "2026-11-27T08:54:37Z",
-      "versionDescription": "Nightly build from [f7965ef](https://github.com/LiveContainer/LiveContainer/commit/f7965ef83fe281f008de180c2ac4a90f093451f9): Fix Launch App Intent open-url parameter handling\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/45969131746/attempts/1).",
+      "versionDescription": "Nightly build from [f7965ef](https://github.com/LiveContainer/LiveContainer/commit/f7965ef): Fix Launch App Intent open-url parameter handling\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/45969131746/attempts/1).\n",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
       "localizedDescription": "Run iOS apps without actually installing them!",
       "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
@@ -80,11 +80,11 @@
       },
       "versions": [
         {
-          "version": "3.6.1",
-          "date": "2025-08-19T07:00:00Z",
-          "localizedDescription": "Stable release 3.6.1. See https://github.com/LiveContainer/LiveContainer/releases/tag/3.6.1",
-          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.6.1/LiveContainer%2BSideStore.ipa",
-          "size": 4232092
+          "version": "3.8.14",
+          "date": "2026-11-27T08:54:37Z",
+          "localizedDescription": "Nightly build from [f7965ef](https://github.com/LiveContainer/LiveContainer/commit/f7965ef): Fix Launch App Intent open-url parameter handling\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/45969131746/attempts/1).\n",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
+          "size": 23997759
         }
       ],
       "releaseChannels": [
@@ -94,21 +94,9 @@
             {
               "version": "3.8.14",
               "date": "2026-11-27T08:54:37Z",
-              "localizedDescription": "Nightly build from [f7965ef](https://github.com/LiveContainer/LiveContainer/commit/f7965ef83fe281f008de180c2ac4a90f093451f9): Fix Launch App Intent open-url parameter handling\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/45969131746/attempts/1).",
+              "localizedDescription": "Nightly build from [f7965ef](https://github.com/LiveContainer/LiveContainer/commit/f7965ef): Fix Launch App Intent open-url parameter handling\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/45969131746/attempts/1).\n",
               "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
               "size": 23997759
-            }
-          ]
-        },
-        {
-          "track": "stable",
-          "releases": [
-            {
-              "version": "3.6.1",
-              "date": "2025-08-19T07:00:00Z",
-              "localizedDescription": "Stable release 3.6.1. See https://github.com/LiveContainer/LiveContainer/releases/tag/3.6.1",
-              "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.6.1/LiveContainer%2BSideStore.ipa",
-              "size": 4232092
             }
           ]
         }
