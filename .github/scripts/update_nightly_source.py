@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Refresh a Nightly-only LiveContainer + SideStore source using official metadata."""
 import json
-import re
 import urllib.request
 from pathlib import Path
 
@@ -44,22 +43,26 @@ def main():
     if ipa is None:
         raise RuntimeError("Nightly release is missing LiveContainer+SideStore.ipa.")
 
-    # The nightly JSON supplies the app version only; never use its
-    # non-combined app metadata as the SideStore source template.
+    # Nightly metadata supplies version information only. Combined-app metadata
+    # always comes from the official SideStore source template.
     version = nightly_app.get("version")
     if not version:
         raise RuntimeError("Official Nightly metadata has no app version.")
 
     published_at = release.get("published_at") or nightly_app.get("versionDate")
-    body = release.get("body") or ""
-    commit_match = re.search(r"\\*\\*Commit:\\*\\* \\[([0-9a-f]{7,40})\\]", body)
-    commit_sha = commit_match.group(1)[:7] if commit_match else ""
-    message_match = re.search(r"\\*\\*Message:\\*\\* (.+)", body)
-    commit_message = message_match.group(1).strip() if message_match else ""
-    description = (
-        f"Nightly build from [{commit_sha}](https://github.com/LiveContainer/LiveContainer/commit/{commit_sha}): "
-        f"{commit_message}"
-    ).strip() if commit_sha else (nightly_app.get("versionDescription") or body)
+    body_lines = (release.get("body") or "").splitlines()
+    commit_line = next((line for line in body_lines if line.startswith("**Commit:** [")), "")
+    message_line = next((line for line in body_lines if line.startswith("**Message:** ")), "")
+    commit_sha = commit_line.split("[", 1)[1].split("]", 1)[0][:7] if commit_line else ""
+    commit_message = message_line.removeprefix("**Message:** ").strip()
+    if commit_sha:
+        description = (
+            f"Nightly build from [{commit_sha}]"
+            f"(https://github.com/LiveContainer/LiveContainer/commit/{commit_sha}): "
+            f"{commit_message}"
+        )
+    else:
+        description = nightly_app.get("versionDescription") or (release.get("body") or "")
 
     entry = {
         "version": version,
@@ -70,12 +73,11 @@ def main():
     }
 
     app = json.loads(json.dumps(official_app))
-    nightly_channel = next(
-        (channel for channel in app.get("releaseChannels", [])
-         if channel.get("track") == "nightly"),
-        None,
+    has_nightly_track = any(
+        channel.get("track") == "nightly"
+        for channel in app.get("releaseChannels", [])
     )
-    if nightly_channel is None:
+    if not has_nightly_track:
         raise RuntimeError("Official combined-source template has no nightly release channel.")
 
     app["name"] = "LiveContainer + SideStore (Nightly)"
@@ -86,7 +88,6 @@ def main():
         "downloadURL": ipa["browser_download_url"],
         "size": ipa["size"],
         "versions": [entry],
-        # Keep exactly one channel so this source cannot offer stable releases.
         "releaseChannels": [{"track": "nightly", "releases": [entry]}],
     })
 
@@ -103,7 +104,7 @@ def main():
         "news": [],
     })
 
-    rendered = json.dumps(template, ensure_ascii=False, indent=2) + "\\n"
+    rendered = json.dumps(template, ensure_ascii=False, indent=2) + "\n"
     json.loads(rendered)
     TARGET.write_text(rendered, encoding="utf-8")
     print(
