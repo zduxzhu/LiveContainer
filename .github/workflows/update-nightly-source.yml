@@ -1,0 +1,40 @@
+name: Update LiveContainer SideStore Nightly source
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-nightly-source
+  cancel-in-progress: true
+
+jobs:
+  update-source:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Refresh source from upstream Nightly release
+        run: python .github/scripts/update_nightly_source.py
+
+      - name: Commit updated source if changed
+        run: |
+          if git diff --quiet -- apps_nightly_ss_lc.json; then
+            echo "Nightly source is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apps_nightly_ss_lc.json
+          git commit -m "chore: update LiveContainer SideStore Nightly source"
+          git push
