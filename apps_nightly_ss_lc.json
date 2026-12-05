@@ -14,15 +14,15 @@
       "bundleIdentifier": "com.kdt.livecontainer",
       "developerName": "LiveContainer Team",
       "subtitle": "Run iOS apps without actually installing them!",
-      "version": "3.8.14",
-      "versionDate": "2026-11-27T08:54:37Z",
-      "versionDescription": "Nightly build from [f7965ef](https://github.com/LiveContainer/LiveContainer/commit/f7965ef): Fix Launch App Intent open-url parameter handling",
+      "version": "3.8.15",
+      "versionDate": "2026-12-05T05:58:08Z",
+      "versionDescription": "Nightly build from [5e25b29](https://github.com/LiveContainer/LiveContainer/commit/5e25b29): show device model in sidestore info overlay, bump version",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
       "localizedDescription": "Run iOS apps without actually installing them!",
       "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
       "tintColor": "#0784FC",
       "category": "utilities",
-      "size": 23997759,
+      "size": 22028267,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/1.png"
       ],
@@ -80,11 +80,11 @@
       },
       "versions": [
         {
-          "version": "3.8.14",
-          "date": "2026-11-27T08:54:37Z",
-          "localizedDescription": "Nightly build from [f7965ef](https://github.com/LiveContainer/LiveContainer/commit/f7965ef): Fix Launch App Intent open-url parameter handling",
+          "version": "3.8.15",
+          "date": "2026-12-05T05:58:08Z",
+          "localizedDescription": "Nightly build from [5e25b29](https://github.com/LiveContainer/LiveContainer/commit/5e25b29): show device model in sidestore info overlay, bump version",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "size": 23997759
+          "size": 22028267
         }
       ],
       "releaseChannels": [
@@ -92,11 +92,11 @@
           "track": "nightly",
           "releases": [
             {
-              "version": "3.8.14",
-              "date": "2026-11-27T08:54:37Z",
-              "localizedDescription": "Nightly build from [f7965ef](https://github.com/LiveContainer/LiveContainer/commit/f7965ef): Fix Launch App Intent open-url parameter handling",
+              "version": "3.8.15",
+              "date": "2026-12-05T05:58:08Z",
+              "localizedDescription": "Nightly build from [5e25b29](https://github.com/LiveContainer/LiveContainer/commit/5e25b29): show device model in sidestore info overlay, bump version",
               "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-              "size": 23997759
+              "size": 22028267
             }
           ]
         }
