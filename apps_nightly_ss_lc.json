@@ -15,14 +15,14 @@
       "developerName": "LiveContainer Team",
       "subtitle": "Run iOS apps without actually installing them!",
       "version": "3.8.15",
-      "versionDate": "2026-12-05T05:58:08Z",
-      "versionDescription": "Nightly build from [5e25b29](https://github.com/LiveContainer/LiveContainer/commit/5e25b29): show device model in sidestore info overlay, bump version",
+      "versionDate": "2026-12-14T02:54:46Z",
+      "versionDescription": "Nightly build from [5c4900e](https://github.com/LiveContainer/LiveContainer/commit/5c4900e): fix #1794",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
       "localizedDescription": "Run iOS apps without actually installing them!",
       "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
       "tintColor": "#0784FC",
       "category": "utilities",
-      "size": 22028267,
+      "size": 22030240,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/1.png"
       ],
@@ -81,10 +81,10 @@
       "versions": [
         {
           "version": "3.8.15",
-          "date": "2026-12-05T05:58:08Z",
-          "localizedDescription": "Nightly build from [5e25b29](https://github.com/LiveContainer/LiveContainer/commit/5e25b29): show device model in sidestore info overlay, bump version",
+          "date": "2026-12-14T02:54:46Z",
+          "localizedDescription": "Nightly build from [5c4900e](https://github.com/LiveContainer/LiveContainer/commit/5c4900e): fix #1794",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "size": 22028267
+          "size": 22030240
         }
       ],
       "releaseChannels": [
@@ -93,10 +93,10 @@
           "releases": [
             {
               "version": "3.8.15",
-              "date": "2026-12-05T05:58:08Z",
-              "localizedDescription": "Nightly build from [5e25b29](https://github.com/LiveContainer/LiveContainer/commit/5e25b29): show device model in sidestore info overlay, bump version",
+              "date": "2026-12-14T02:54:46Z",
+              "localizedDescription": "Nightly build from [5c4900e](https://github.com/LiveContainer/LiveContainer/commit/5c4900e): fix #1794",
               "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-              "size": 22028267
+              "size": 22030240
             }
           ]
         }
