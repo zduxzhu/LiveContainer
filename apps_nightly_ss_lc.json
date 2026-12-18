@@ -14,15 +14,15 @@
       "bundleIdentifier": "com.kdt.livecontainer",
       "developerName": "LiveContainer Team",
       "subtitle": "Run iOS apps without actually installing them!",
-      "version": "3.8.15",
-      "versionDate": "2026-12-14T02:54:46Z",
-      "versionDescription": "Nightly build from [5c4900e](https://github.com/LiveContainer/LiveContainer/commit/5c4900e): fix #1794",
+      "version": "3.8.16",
+      "versionDate": "2026-12-18T16:08:57Z",
+      "versionDescription": "Nightly build from [8db9124](https://github.com/LiveContainer/LiveContainer/commit/8db9124): Fix #1797, bump version",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
       "localizedDescription": "Run iOS apps without actually installing them!",
       "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
       "tintColor": "#0784FC",
       "category": "utilities",
-      "size": 22030240,
+      "size": 22029601,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/1.png"
       ],
@@ -80,11 +80,11 @@
       },
       "versions": [
         {
-          "version": "3.8.15",
-          "date": "2026-12-14T02:54:46Z",
-          "localizedDescription": "Nightly build from [5c4900e](https://github.com/LiveContainer/LiveContainer/commit/5c4900e): fix #1794",
+          "version": "3.8.16",
+          "date": "2026-12-18T16:08:57Z",
+          "localizedDescription": "Nightly build from [8db9124](https://github.com/LiveContainer/LiveContainer/commit/8db9124): Fix #1797, bump version",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "size": 22030240
+          "size": 22029601
         }
       ],
       "releaseChannels": [
@@ -92,11 +92,11 @@
           "track": "nightly",
           "releases": [
             {
-              "version": "3.8.15",
-              "date": "2026-12-14T02:54:46Z",
-              "localizedDescription": "Nightly build from [5c4900e](https://github.com/LiveContainer/LiveContainer/commit/5c4900e): fix #1794",
+              "version": "3.8.16",
+              "date": "2026-12-18T16:08:57Z",
+              "localizedDescription": "Nightly build from [8db9124](https://github.com/LiveContainer/LiveContainer/commit/8db9124): Fix #1797, bump version",
               "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-              "size": 22030240
+              "size": 22029601
             }
           ]
         }
