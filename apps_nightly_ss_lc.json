@@ -14,15 +14,15 @@
       "bundleIdentifier": "com.kdt.livecontainer",
       "developerName": "LiveContainer Team",
       "subtitle": "Run iOS apps without actually installing them!",
-      "version": "3.4.50",
-      "versionDate": "2026-12-27T09:31:47Z",
-      "versionDescription": "Nightly build from [253799a](https://github.com/LiveContainer/LiveContainer/commit/253799a): allow managing add-ons in non primary lc",
+      "version": "3.8.18",
+      "versionDate": "2026-12-27T13:27:13Z",
+      "versionDescription": "Nightly build from [527ea7e](https://github.com/LiveContainer/LiveContainer/commit/527ea7e): allow add-on to set badge for a tab",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
       "localizedDescription": "Run iOS apps without actually installing them!",
       "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
       "tintColor": "#0784FC",
       "category": "utilities",
-      "size": 22038697,
+      "size": 22045396,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/1.png"
       ],
@@ -80,11 +80,11 @@
       },
       "versions": [
         {
-          "version": "3.4.50",
-          "date": "2026-12-27T09:31:47Z",
-          "localizedDescription": "Nightly build from [253799a](https://github.com/LiveContainer/LiveContainer/commit/253799a): allow managing add-ons in non primary lc",
+          "version": "3.8.18",
+          "date": "2026-12-27T13:27:13Z",
+          "localizedDescription": "Nightly build from [527ea7e](https://github.com/LiveContainer/LiveContainer/commit/527ea7e): allow add-on to set badge for a tab",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "size": 22038697
+          "size": 22045396
         }
       ],
       "releaseChannels": [
@@ -92,11 +92,11 @@
           "track": "nightly",
           "releases": [
             {
-              "version": "3.4.50",
-              "date": "2026-12-27T09:31:47Z",
-              "localizedDescription": "Nightly build from [253799a](https://github.com/LiveContainer/LiveContainer/commit/253799a): allow managing add-ons in non primary lc",
+              "version": "3.8.18",
+              "date": "2026-12-27T13:27:13Z",
+              "localizedDescription": "Nightly build from [527ea7e](https://github.com/LiveContainer/LiveContainer/commit/527ea7e): allow add-on to set badge for a tab",
               "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-              "size": 22038697
+              "size": 22045396
             }
           ]
         }
