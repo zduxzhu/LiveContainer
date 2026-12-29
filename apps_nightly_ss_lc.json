@@ -22,7 +22,7 @@
       "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
       "tintColor": "#0784FC",
       "category": "utilities",
-      "size": 22045396,
+      "size": 22123736,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/1.png"
       ],
@@ -84,7 +84,7 @@
           "date": "2026-12-27T13:27:13Z",
           "localizedDescription": "Nightly build from [527ea7e](https://github.com/LiveContainer/LiveContainer/commit/527ea7e): allow add-on to set badge for a tab",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "size": 22045396
+          "size": 22123736
         }
       ],
       "releaseChannels": [
@@ -96,7 +96,7 @@
               "date": "2026-12-27T13:27:13Z",
               "localizedDescription": "Nightly build from [527ea7e](https://github.com/LiveContainer/LiveContainer/commit/527ea7e): allow add-on to set badge for a tab",
               "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-              "size": 22045396
+              "size": 22123736
             }
           ]
         }
